@@ -1,6 +1,6 @@
 {
-  "calls_today": 43,
-  "date": "2026-11-30",
+  "calls_today": 14,
+  "date": "2026-12-01",
   "matches": {
     "0643db2e-fd71-41d6-bad1-df3513607f3f": {
       "centuries_sent": [
@@ -222,11 +222,11 @@
       "centuries_sent": [
         "Rachin Ravindra|New Zealand Inning 2"
       ],
-      "completed": false,
+      "completed": true,
       "fivefers_sent": [
         "Akash Deep|New Zealand Inning 1"
       ],
-      "result_sent": false,
+      "result_sent": true,
       "toss_sent": true
     },
     "d342801e-1419-4024-880a-7e0faa697a63": {
