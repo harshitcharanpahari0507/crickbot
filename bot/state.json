@@ -1,6 +1,6 @@
 {
-  "calls_today": 6,
-  "date": "2026-12-11",
+  "calls_today": 10,
+  "date": "2026-12-12",
   "matches": {
     "0643db2e-fd71-41d6-bad1-df3513607f3f": {
       "centuries_sent": [
@@ -295,7 +295,191 @@
   "quota_exhausted_date": null,
   "series_search_next": {
     "india": "2026-12-12",
-    "ipl": "2026-12-12"
+    "ipl": "2026-12-19"
   },
-  "watched_series": {}
+  "watched_series": {
+    "f0606c40-1204-4b50-9f40-bad18975c8ba": {
+      "end_date": "2026-12-27",
+      "kind": "india",
+      "matches": [
+        {
+          "bbbEnabled": false,
+          "date": "2026-12-24",
+          "dateTimeGMT": "2026-12-24T13:30:00",
+          "fantasyEnabled": false,
+          "hasSquad": false,
+          "id": "4378018d-3ba6-4874-b018-1f089118577c",
+          "matchEnded": false,
+          "matchStarted": false,
+          "matchType": "t20",
+          "name": "India vs Sri Lanka, 2nd T20I, Sri Lanka tour of India, 2026",
+          "status": "Match starts at Dec 24, 13:30 GMT",
+          "teamInfo": [
+            {
+              "img": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=48",
+              "name": "India",
+              "shortname": "IND"
+            },
+            {
+              "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48",
+              "name": "Sri Lanka",
+              "shortname": "SL"
+            }
+          ],
+          "teams": [
+            "India",
+            "Sri Lanka"
+          ],
+          "venue": "Barabati Stadium, Cuttack"
+        },
+        {
+          "bbbEnabled": false,
+          "date": "2026-12-22",
+          "dateTimeGMT": "2026-12-22T13:30:00",
+          "fantasyEnabled": false,
+          "hasSquad": false,
+          "id": "5c4e90b8-1b4a-40b4-bf1d-6e524b5cd3bc",
+          "matchEnded": false,
+          "matchStarted": false,
+          "matchType": "t20",
+          "name": "India vs Sri Lanka, 1st T20I, Sri Lanka tour of India, 2026",
+          "status": "Match starts at Dec 22, 13:30 GMT",
+          "teamInfo": [
+            {
+              "img": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=48",
+              "name": "India",
+              "shortname": "IND"
+            },
+            {
+              "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48",
+              "name": "Sri Lanka",
+              "shortname": "SL"
+            }
+          ],
+          "teams": [
+            "India",
+            "Sri Lanka"
+          ],
+          "venue": "Niranjan Shah Stadium, Khandheri, Rajkot"
+        },
+        {
+          "bbbEnabled": false,
+          "date": "2026-12-13",
+          "dateTimeGMT": "2026-12-13T08:30:00",
+          "fantasyEnabled": false,
+          "hasSquad": false,
+          "id": "0de6bd83-084d-4141-9323-9be80ba87465",
+          "matchEnded": false,
+          "matchStarted": false,
+          "name": "India vs Sri Lanka, 1st ODI, Sri Lanka tour of India, 2026",
+          "status": "Match starts at Dec 13, 08:30 GMT",
+          "teamInfo": [
+            {
+              "img": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=48",
+              "name": "India",
+              "shortname": "IND"
+            },
+            {
+              "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48",
+              "name": "Sri Lanka",
+              "shortname": "SL"
+            }
+          ],
+          "teams": [
+            "India",
+            "Sri Lanka"
+          ],
+          "venue": "ACA-VDCA Cricket Stadium, Visakhapatnam"
+        },
+        {
+          "bbbEnabled": false,
+          "date": "2026-12-19",
+          "dateTimeGMT": "2026-12-19T08:30:00",
+          "fantasyEnabled": false,
+          "hasSquad": false,
+          "id": "03a16c03-ea25-4b69-9a95-e99c91961310",
+          "matchEnded": false,
+          "matchStarted": false,
+          "name": "India vs Sri Lanka, 3rd ODI, Sri Lanka tour of India, 2026",
+          "status": "Match starts at Dec 19, 08:30 GMT",
+          "teamInfo": [
+            {
+              "img": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=48",
+              "name": "India",
+              "shortname": "IND"
+            },
+            {
+              "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48",
+              "name": "Sri Lanka",
+              "shortname": "SL"
+            }
+          ],
+          "teams": [
+            "India",
+            "Sri Lanka"
+          ],
+          "venue": "Narendra Modi Stadium, Ahmedabad"
+        },
+        {
+          "bbbEnabled": false,
+          "date": "2026-12-16",
+          "dateTimeGMT": "2026-12-16T08:30:00",
+          "fantasyEnabled": false,
+          "hasSquad": false,
+          "id": "09dba477-11e4-436f-888a-f50d835de2be",
+          "matchEnded": false,
+          "matchStarted": false,
+          "name": "India vs Sri Lanka, 2nd ODI, Sri Lanka tour of India, 2026",
+          "status": "Match starts at Dec 16, 08:30 GMT",
+          "teamInfo": [
+            {
+              "img": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=48",
+              "name": "India",
+              "shortname": "IND"
+            },
+            {
+              "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48",
+              "name": "Sri Lanka",
+              "shortname": "SL"
+            }
+          ],
+          "teams": [
+            "India",
+            "Sri Lanka"
+          ],
+          "venue": "M.Chinnaswamy Stadium, Bengaluru"
+        },
+        {
+          "bbbEnabled": false,
+          "date": "2026-12-27",
+          "dateTimeGMT": "2026-12-27T13:30:00",
+          "fantasyEnabled": false,
+          "hasSquad": false,
+          "id": "f39855ec-4746-4f00-9de8-f6623a4ee5e6",
+          "matchEnded": false,
+          "matchStarted": false,
+          "matchType": "t20",
+          "name": "India vs Sri Lanka, 3rd T20I, Sri Lanka tour of India, 2026",
+          "status": "Match starts at Dec 27, 13:30 GMT",
+          "teamInfo": [
+            {
+              "img": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=48",
+              "name": "India",
+              "shortname": "IND"
+            },
+            {
+              "img": "https://g.cricapi.com/iapi/4191-638101639309122979.webp?w=48",
+              "name": "Sri Lanka",
+              "shortname": "SL"
+            }
+          ],
+          "teams": [
+            "India",
+            "Sri Lanka"
+          ],
+          "venue": "Maharashtra Cricket Association Stadium, Pune"
+        }
+      ]
+    }
+  }
 }
