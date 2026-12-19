@@ -1,7 +1,14 @@
 {
-  "calls_today": 24,
-  "date": "2026-12-18",
+  "calls_today": 10,
+  "date": "2026-12-19",
   "matches": {
+    "03a16c03-ea25-4b69-9a95-e99c91961310": {
+      "centuries_sent": [],
+      "completed": false,
+      "fivefers_sent": [],
+      "result_sent": false,
+      "toss_sent": false
+    },
     "0643db2e-fd71-41d6-bad1-df3513607f3f": {
       "centuries_sent": [
         "Shreyas Iyer|India Inning 1"
@@ -316,7 +323,7 @@
   "quota_exhausted_date": null,
   "series_search_next": {
     "india": "2026-12-12",
-    "ipl": "2026-12-19"
+    "ipl": "2026-12-26"
   },
   "watched_series": {
     "f0606c40-1204-4b50-9f40-bad18975c8ba": {
