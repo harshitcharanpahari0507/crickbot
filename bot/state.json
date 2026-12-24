@@ -1,5 +1,5 @@
 {
-  "calls_today": 12,
+  "calls_today": 27,
   "date": "2026-12-24",
   "matches": {
     "03a16c03-ea25-4b69-9a95-e99c91961310": {
@@ -123,7 +123,7 @@
       "completed": false,
       "fivefers_sent": [],
       "result_sent": false,
-      "toss_sent": false
+      "toss_sent": true
     },
     "4cb54768-b317-42c6-bb7d-409dd2a6c862": {
       "centuries_sent": [],
