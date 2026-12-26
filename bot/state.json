@@ -1,6 +1,6 @@
 {
-  "calls_today": 25,
-  "date": "2026-12-25",
+  "calls_today": 5,
+  "date": "2026-12-26",
   "matches": {
     "03a16c03-ea25-4b69-9a95-e99c91961310": {
       "centuries_sent": [],
@@ -337,7 +337,7 @@
   "quota_exhausted_date": null,
   "series_search_next": {
     "india": "2026-12-12",
-    "ipl": "2026-12-26"
+    "ipl": "2027-01-02"
   },
   "watched_series": {
     "f0606c40-1204-4b50-9f40-bad18975c8ba": {
