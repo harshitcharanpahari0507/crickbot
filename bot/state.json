@@ -1,6 +1,6 @@
 {
-  "calls_today": 14,
-  "date": "2026-12-31",
+  "calls_today": 6,
+  "date": "2027-01-01",
   "matches": {
     "03a16c03-ea25-4b69-9a95-e99c91961310": {
       "centuries_sent": [],
@@ -346,5 +346,102 @@
     "india": "2027-01-01",
     "ipl": "2027-01-02"
   },
-  "watched_series": {}
+  "watched_series": {
+    "db2ae42c-2496-43c5-9af7-87010194c355": {
+      "end_date": "2027-01-09",
+      "kind": "india",
+      "matches": [
+        {
+          "bbbEnabled": false,
+          "date": "2027-01-03",
+          "dateTimeGMT": "2027-01-03T08:30:00",
+          "fantasyEnabled": false,
+          "hasSquad": false,
+          "id": "affb4f81-cc41-41a2-9f77-1ed759008d7c",
+          "matchEnded": false,
+          "matchStarted": false,
+          "matchType": "odi",
+          "name": "India vs Zimbabwe, 1st ODI, Zimbabwe tour of India, 2027",
+          "status": "Match starts at Jan 03, 08:30 GMT",
+          "teamInfo": [
+            {
+              "img": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=48",
+              "name": "India",
+              "shortname": "IND"
+            },
+            {
+              "img": "https://g.cricapi.com/iapi/575-637877079629985215.webp?w=48",
+              "name": "Zimbabwe",
+              "shortname": "ZIM"
+            }
+          ],
+          "teams": [
+            "India",
+            "Zimbabwe"
+          ],
+          "venue": "Eden Gardens, Kolkata"
+        },
+        {
+          "bbbEnabled": false,
+          "date": "2027-01-06",
+          "dateTimeGMT": "2027-01-06T08:30:00",
+          "fantasyEnabled": false,
+          "hasSquad": false,
+          "id": "2e7a336b-dcf4-4fe9-802f-352f2fa6e713",
+          "matchEnded": false,
+          "matchStarted": false,
+          "matchType": "odi",
+          "name": "India vs Zimbabwe, 2nd ODI, Zimbabwe tour of India, 2027",
+          "status": "Match starts at Jan 06, 08:30 GMT",
+          "teamInfo": [
+            {
+              "img": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=48",
+              "name": "India",
+              "shortname": "IND"
+            },
+            {
+              "img": "https://g.cricapi.com/iapi/575-637877079629985215.webp?w=48",
+              "name": "Zimbabwe",
+              "shortname": "ZIM"
+            }
+          ],
+          "teams": [
+            "India",
+            "Zimbabwe"
+          ],
+          "venue": "Rajiv Gandhi International Stadium, Hyderabad"
+        },
+        {
+          "bbbEnabled": false,
+          "date": "2027-01-09",
+          "dateTimeGMT": "2027-01-09T08:30:00",
+          "fantasyEnabled": false,
+          "hasSquad": false,
+          "id": "39311193-4ef3-4213-9011-e76d39be0eb5",
+          "matchEnded": false,
+          "matchStarted": false,
+          "matchType": "odi",
+          "name": "India vs Zimbabwe, 3rd ODI, Zimbabwe tour of India, 2027",
+          "status": "Match starts at Jan 09, 08:30 GMT",
+          "teamInfo": [
+            {
+              "img": "https://g.cricapi.com/iapi/31-637877061080567215.webp?w=48",
+              "name": "India",
+              "shortname": "IND"
+            },
+            {
+              "img": "https://g.cricapi.com/iapi/575-637877079629985215.webp?w=48",
+              "name": "Zimbabwe",
+              "shortname": "ZIM"
+            }
+          ],
+          "teams": [
+            "India",
+            "Zimbabwe"
+          ],
+          "venue": "Wankhede Stadium, Mumbai"
+        }
+      ]
+    }
+  }
 }
